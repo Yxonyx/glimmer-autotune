@@ -15,3 +15,5 @@ Selected decode rate relative to target only **1.68×**. Excluded configurations
 Rates and times are means of per-prompt medians after warm-up. Decode excludes the first streamed chunk. Total includes prompt processing. Peak MLX includes model loading. Acceptance is the pooled ratio of accepted to proposed tokens.
 
 Short greedy runs check output agreement on these prompts only. Repeat close results before changing a server. The settings file is a merge example.
+
+The target-only baseline switched from AC to battery mid-run. Both draft runs used battery, block 6 first. Treat the speedup relative to baseline as indicative only.

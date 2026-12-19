@@ -6,7 +6,7 @@ Find a fast DFlash draft and block size for your Apple Silicon Mac. This local C
 
 ## M2 Max example
 
-The one-round sweep selected the 4-bit draft at block 8 (39.43 tok/s), narrowly ahead of block 6 (39.08). A separate [three-round comparison](examples/confirmation.md) selected block 6 at 36.27 tok/s, versus 32.02 for block 8 and 21.65 for the target alone. The 8-token configuration ran last and slowed across rounds. The run order was fixed, so the results cannot isolate the effect of block size from changing system load. Repeat finalists in reverse order before treating a small lead as stable.
+The one-round sweep selected the 4-bit draft at block 8 (39.43 tok/s), narrowly ahead of block 6 (39.08). A separate [three-round comparison](examples/confirmation.md) selected block 6 at 36.27 tok/s, versus 32.02 for block 8 and 21.65 for the target alone. The first sweep ran on AC. The Mac switched to battery during the follow-up target-only baseline, before either draft was tested. Both follow-up draft runs used battery power. The 8-token configuration ran last and slowed across rounds. The run order was fixed, so the results cannot isolate the effect of block size from changing system load. Repeat finalists in reverse order before treating a small lead as stable.
 
 [27 timed trials](examples/confirmation.json) · Shiftedx QAD INT4 Vision MLX target at revision `4f1c891648233ddc07519403951a3f97a0742d1e` with the kaisers 4-bit draft. Local paths are replaced with model IDs. To repeat, pass the target and a single 4-bit draft with `--blocks 6 8 --rounds 3`.
 
