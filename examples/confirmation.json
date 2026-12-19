@@ -1,0 +1,493 @@
+{
+  "hardware": {
+    "chip": "Apple M2 Max",
+    "memory_GiB": 64,
+    "macOS": "27.2.1",
+    "omlx": "0.8.7",
+    "mlx": "0.32.5"
+  },
+  "target": "Shiftedx/Muse-Glimmer-1.5-30B-QAD-INT4-Vision-MLX",
+  "objective": "speed",
+  "rounds": 3,
+  "tokens": 128,
+  "tasks": [
+    "code",
+    "json",
+    "prose"
+  ],
+  "results": [
+    {
+      "draft": null,
+      "block": null,
+      "on_load": false,
+      "decode_tps": 21.645065300226015,
+      "seconds": 7.022260319441557,
+      "ttft": 1.1377426113467664,
+      "peak_GB": 17.0638751,
+      "acceptance": null,
+      "signatures": {
+        "code": [
+          128,
+          "2d76a2b3d0f27b69e3d64c212ef1b86aedcbb5d7e708b24520870d2beffddd98"
+        ],
+        "json": [
+          128,
+          "d15a4d8f487f7d6346b9f38a87f732d57b9f4ad99505d998cf8c13ab7145d465"
+        ],
+        "prose": [
+          128,
+          "e00a147186f389db4dad640ed8b43c6408268df9f12d13a0e39f58011b43aad2"
+        ]
+      },
+      "per_task": {
+        "code": 21.836284362323156,
+        "json": 21.66741738396818,
+        "prose": 21.431494154386712
+      },
+      "trials": [
+        {
+          "task": "code",
+          "engine": "vlm",
+          "cycles": 0,
+          "accepted": 0,
+          "proposed": 0,
+          "ttft": 1.1175342921633273,
+          "tokens": 128,
+          "first_chunk": 1,
+          "seconds": 6.901506333146244,
+          "decode_tps": 21.957229236263366,
+          "peak_GB": 17.060794712,
+          "digest": "2d76a2b3d0f27b69e3d64c212ef1b86aedcbb5d7e708b24520870d2beffddd98"
+        },
+        {
+          "task": "json",
+          "engine": "vlm",
+          "cycles": 0,
+          "accepted": 0,
+          "proposed": 0,
+          "ttft": 1.1157660419121385,
+          "tokens": 128,
+          "first_chunk": 1,
+          "seconds": 6.909330916823819,
+          "decode_tps": 21.920873027582353,
+          "peak_GB": 17.06387506,
+          "digest": "d15a4d8f487f7d6346b9f38a87f732d57b9f4ad99505d998cf8c13ab7145d465"
+        },
+        {
+          "task": "prose",
+          "engine": "vlm",
+          "cycles": 0,
+          "accepted": 0,
+          "proposed": 0,
+          "ttft": 1.1032243340741843,
+          "tokens": 128,
+          "first_chunk": 1,
+          "seconds": 7.029082749970257,
+          "decode_tps": 21.431494154386712,
+          "peak_GB": 17.06387506,
+          "digest": "e00a147186f389db4dad640ed8b43c6408268df9f12d13a0e39f58011b43aad2"
+        },
+        {
+          "task": "code",
+          "engine": "vlm",
+          "cycles": 0,
+          "accepted": 0,
+          "proposed": 0,
+          "ttft": 1.1659309170208871,
+          "tokens": 128,
+          "first_chunk": 1,
+          "seconds": 7.322058083023876,
+          "decode_tps": 20.629853246267125,
+          "peak_GB": 17.06387506,
+          "digest": "2d76a2b3d0f27b69e3d64c212ef1b86aedcbb5d7e708b24520870d2beffddd98"
+        },
+        {
+          "task": "json",
+          "engine": "vlm",
+          "cycles": 0,
+          "accepted": 0,
+          "proposed": 0,
+          "ttft": 1.182493125088513,
+          "tokens": 128,
+          "first_chunk": 1,
+          "seconds": 7.240210167132318,
+          "decode_tps": 20.964993762262562,
+          "peak_GB": 17.0638751,
+          "digest": "d15a4d8f487f7d6346b9f38a87f732d57b9f4ad99505d998cf8c13ab7145d465"
+        },
+        {
+          "task": "prose",
+          "engine": "vlm",
+          "cycles": 0,
+          "accepted": 0,
+          "proposed": 0,
+          "ttft": 1.2113629579544067,
+          "tokens": 128,
+          "first_chunk": 1,
+          "seconds": 7.103172292001545,
+          "decode_tps": 21.555347907492877,
+          "peak_GB": 17.0638751,
+          "digest": "e00a147186f389db4dad640ed8b43c6408268df9f12d13a0e39f58011b43aad2"
+        },
+        {
+          "task": "code",
+          "engine": "vlm",
+          "cycles": 0,
+          "accepted": 0,
+          "proposed": 0,
+          "ttft": 1.184952958021313,
+          "tokens": 128,
+          "first_chunk": 1,
+          "seconds": 7.000960750039667,
+          "decode_tps": 21.836284362323156,
+          "peak_GB": 17.0638751,
+          "digest": "2d76a2b3d0f27b69e3d64c212ef1b86aedcbb5d7e708b24520870d2beffddd98"
+        },
+        {
+          "task": "json",
+          "engine": "vlm",
+          "cycles": 0,
+          "accepted": 0,
+          "proposed": 0,
+          "ttft": 1.1139320000074804,
+          "tokens": 128,
+          "first_chunk": 1,
+          "seconds": 6.975267375120893,
+          "decode_tps": 21.66741738396818,
+          "peak_GB": 17.0638751,
+          "digest": "d15a4d8f487f7d6346b9f38a87f732d57b9f4ad99505d998cf8c13ab7145d465"
+        },
+        {
+          "task": "prose",
+          "engine": "vlm",
+          "cycles": 0,
+          "accepted": 0,
+          "proposed": 0,
+          "ttft": 1.1315308751072735,
+          "tokens": 128,
+          "first_chunk": 1,
+          "seconds": 7.090552833164111,
+          "decode_tps": 21.312222189128015,
+          "peak_GB": 17.0638751,
+          "digest": "e00a147186f389db4dad640ed8b43c6408268df9f12d13a0e39f58011b43aad2"
+        }
+      ]
+    },
+    {
+      "draft": "kaisers/Muse-Glimmer-1.5-30B-DFlash2-MLX-4bit",
+      "block": 6,
+      "on_load": false,
+      "decode_tps": 36.26608740466121,
+      "seconds": 4.777585250325501,
+      "ttft": 1.2569653193932027,
+      "peak_GB": 19.2761401,
+      "acceptance": 0.8088842975206612,
+      "signatures": {
+        "code": [
+          128,
+          "2d76a2b3d0f27b69e3d64c212ef1b86aedcbb5d7e708b24520870d2beffddd98"
+        ],
+        "json": [
+          128,
+          "d15a4d8f487f7d6346b9f38a87f732d57b9f4ad99505d998cf8c13ab7145d465"
+        ],
+        "prose": [
+          128,
+          "e00a147186f389db4dad640ed8b43c6408268df9f12d13a0e39f58011b43aad2"
+        ]
+      },
+      "per_task": {
+        "code": 33.99000165394757,
+        "json": 37.29592183237973,
+        "prose": 37.51233872765631
+      },
+      "trials": [
+        {
+          "task": "code",
+          "engine": "vlm",
+          "cycles": 42,
+          "accepted": 84,
+          "proposed": 110,
+          "ttft": 1.1369099589064717,
+          "tokens": 128,
+          "first_chunk": 1,
+          "seconds": 4.8695211668964475,
+          "decode_tps": 34.02443836854628,
+          "peak_GB": 19.272994356,
+          "digest": "2d76a2b3d0f27b69e3d64c212ef1b86aedcbb5d7e708b24520870d2beffddd98"
+        },
+        {
+          "task": "json",
+          "engine": "vlm",
+          "cycles": 38,
+          "accepted": 88,
+          "proposed": 106,
+          "ttft": 1.2649934580549598,
+          "tokens": 128,
+          "first_chunk": 1,
+          "seconds": 4.5662817500997335,
+          "decode_tps": 38.46983018903142,
+          "peak_GB": 19.276140036,
+          "digest": "d15a4d8f487f7d6346b9f38a87f732d57b9f4ad99505d998cf8c13ab7145d465"
+        },
+        {
+          "task": "prose",
+          "engine": "vlm",
+          "cycles": 37,
+          "accepted": 89,
+          "proposed": 108,
+          "ttft": 1.2425412910524756,
+          "tokens": 128,
+          "first_chunk": 1,
+          "seconds": 4.585429333150387,
+          "decode_tps": 37.991101825922364,
+          "peak_GB": 19.276140036,
+          "digest": "e00a147186f389db4dad640ed8b43c6408268df9f12d13a0e39f58011b43aad2"
+        },
+        {
+          "task": "code",
+          "engine": "vlm",
+          "cycles": 42,
+          "accepted": 84,
+          "proposed": 108,
+          "ttft": 1.260078249964863,
+          "tokens": 128,
+          "first_chunk": 1,
+          "seconds": 4.996471124934033,
+          "decode_tps": 33.99000165394757,
+          "peak_GB": 19.276140036,
+          "digest": "2d76a2b3d0f27b69e3d64c212ef1b86aedcbb5d7e708b24520870d2beffddd98"
+        },
+        {
+          "task": "json",
+          "engine": "vlm",
+          "cycles": 38,
+          "accepted": 88,
+          "proposed": 106,
+          "ttft": 1.286808375036344,
+          "tokens": 128,
+          "first_chunk": 1,
+          "seconds": 4.779995874967426,
+          "decode_tps": 36.35647957703548,
+          "peak_GB": 19.276140084,
+          "digest": "d15a4d8f487f7d6346b9f38a87f732d57b9f4ad99505d998cf8c13ab7145d465"
+        },
+        {
+          "task": "prose",
+          "engine": "vlm",
+          "cycles": 37,
+          "accepted": 89,
+          "proposed": 108,
+          "ttft": 1.2555144999641925,
+          "tokens": 128,
+          "first_chunk": 1,
+          "seconds": 4.641067208955064,
+          "decode_tps": 37.51233872765631,
+          "peak_GB": 19.276140084,
+          "digest": "e00a147186f389db4dad640ed8b43c6408268df9f12d13a0e39f58011b43aad2"
+        },
+        {
+          "task": "code",
+          "engine": "vlm",
+          "cycles": 42,
+          "accepted": 84,
+          "proposed": 108,
+          "ttft": 1.2285730831790715,
+          "tokens": 128,
+          "first_chunk": 1,
+          "seconds": 5.045611958019435,
+          "decode_tps": 33.271864438454635,
+          "peak_GB": 19.276140084,
+          "digest": "2d76a2b3d0f27b69e3d64c212ef1b86aedcbb5d7e708b24520870d2beffddd98"
+        },
+        {
+          "task": "json",
+          "engine": "vlm",
+          "cycles": 38,
+          "accepted": 88,
+          "proposed": 106,
+          "ttft": 1.2900193750392646,
+          "tokens": 128,
+          "first_chunk": 1,
+          "seconds": 4.695217417087406,
+          "decode_tps": 37.29592183237973,
+          "peak_GB": 19.2761401,
+          "digest": "d15a4d8f487f7d6346b9f38a87f732d57b9f4ad99505d998cf8c13ab7145d465"
+        },
+        {
+          "task": "prose",
+          "engine": "vlm",
+          "cycles": 37,
+          "accepted": 89,
+          "proposed": 108,
+          "ttft": 1.2869605419691652,
+          "tokens": 128,
+          "first_chunk": 1,
+          "seconds": 4.701897375052795,
+          "decode_tps": 37.18956051240373,
+          "peak_GB": 19.2761401,
+          "digest": "e00a147186f389db4dad640ed8b43c6408268df9f12d13a0e39f58011b43aad2"
+        }
+      ]
+    },
+    {
+      "draft": "kaisers/Muse-Glimmer-1.5-30B-DFlash2-MLX-4bit",
+      "block": 8,
+      "on_load": false,
+      "decode_tps": 32.02327399666081,
+      "seconds": 5.457050402415916,
+      "ttft": 1.4506393886792164,
+      "peak_GB": 19.27613988,
+      "acceptance": 0.8120603015075377,
+      "signatures": {
+        "code": [
+          128,
+          "2d76a2b3d0f27b69e3d64c212ef1b86aedcbb5d7e708b24520870d2beffddd98"
+        ],
+        "json": [
+          128,
+          "d15a4d8f487f7d6346b9f38a87f732d57b9f4ad99505d998cf8c13ab7145d465"
+        ],
+        "prose": [
+          128,
+          "e00a147186f389db4dad640ed8b43c6408268df9f12d13a0e39f58011b43aad2"
+        ]
+      },
+      "per_task": {
+        "code": 29.677172247028423,
+        "json": 32.81186192071209,
+        "prose": 33.580787822241916
+      },
+      "trials": [
+        {
+          "task": "code",
+          "engine": "vlm",
+          "cycles": 40,
+          "accepted": 86,
+          "proposed": 112,
+          "ttft": 1.190422415966168,
+          "tokens": 128,
+          "first_chunk": 1,
+          "seconds": 5.231120457872748,
+          "decode_tps": 31.430212968865096,
+          "peak_GB": 19.272993916,
+          "digest": "2d76a2b3d0f27b69e3d64c212ef1b86aedcbb5d7e708b24520870d2beffddd98"
+        },
+        {
+          "task": "json",
+          "engine": "vlm",
+          "cycles": 34,
+          "accepted": 92,
+          "proposed": 109,
+          "ttft": 1.309507291065529,
+          "tokens": 128,
+          "first_chunk": 1,
+          "seconds": 4.868768625194207,
+          "decode_tps": 35.68156088518578,
+          "peak_GB": 19.276139816,
+          "digest": "d15a4d8f487f7d6346b9f38a87f732d57b9f4ad99505d998cf8c13ab7145d465"
+        },
+        {
+          "task": "prose",
+          "engine": "vlm",
+          "cycles": 35,
+          "accepted": 91,
+          "proposed": 111,
+          "ttft": 1.367892709095031,
+          "tokens": 128,
+          "first_chunk": 1,
+          "seconds": 4.968453916953877,
+          "decode_tps": 35.27227914437355,
+          "peak_GB": 19.276139816,
+          "digest": "e00a147186f389db4dad640ed8b43c6408268df9f12d13a0e39f58011b43aad2"
+        },
+        {
+          "task": "code",
+          "engine": "vlm",
+          "cycles": 39,
+          "accepted": 87,
+          "proposed": 112,
+          "ttft": 1.4698432080913335,
+          "tokens": 128,
+          "first_chunk": 1,
+          "seconds": 5.8162060000468045,
+          "decode_tps": 29.219834164570845,
+          "peak_GB": 19.276139816,
+          "digest": "2d76a2b3d0f27b69e3d64c212ef1b86aedcbb5d7e708b24520870d2beffddd98"
+        },
+        {
+          "task": "json",
+          "engine": "vlm",
+          "cycles": 36,
+          "accepted": 90,
+          "proposed": 107,
+          "ttft": 1.5389553750865161,
+          "tokens": 128,
+          "first_chunk": 1,
+          "seconds": 5.409506833180785,
+          "decode_tps": 32.81186192071209,
+          "peak_GB": 19.276139868,
+          "digest": "d15a4d8f487f7d6346b9f38a87f732d57b9f4ad99505d998cf8c13ab7145d465"
+        },
+        {
+          "task": "prose",
+          "engine": "vlm",
+          "cycles": 35,
+          "accepted": 91,
+          "proposed": 111,
+          "ttft": 1.4188040408771485,
+          "tokens": 128,
+          "first_chunk": 1,
+          "seconds": 5.20072841597721,
+          "decode_tps": 33.580787822241916,
+          "peak_GB": 19.276139868,
+          "digest": "e00a147186f389db4dad640ed8b43c6408268df9f12d13a0e39f58011b43aad2"
+        },
+        {
+          "task": "code",
+          "engine": "vlm",
+          "cycles": 38,
+          "accepted": 88,
+          "proposed": 113,
+          "ttft": 1.4815324998926371,
+          "tokens": 128,
+          "first_chunk": 1,
+          "seconds": 5.760915958089754,
+          "decode_tps": 29.677172247028423,
+          "peak_GB": 19.276139868,
+          "digest": "2d76a2b3d0f27b69e3d64c212ef1b86aedcbb5d7e708b24520870d2beffddd98"
+        },
+        {
+          "task": "json",
+          "engine": "vlm",
+          "cycles": 34,
+          "accepted": 92,
+          "proposed": 109,
+          "ttft": 1.463270917069167,
+          "tokens": 128,
+          "first_chunk": 1,
+          "seconds": 5.53523070900701,
+          "decode_tps": 31.18891307606964,
+          "peak_GB": 19.27613988,
+          "digest": "d15a4d8f487f7d6346b9f38a87f732d57b9f4ad99505d998cf8c13ab7145d465"
+        },
+        {
+          "task": "prose",
+          "engine": "vlm",
+          "cycles": 35,
+          "accepted": 91,
+          "proposed": 111,
+          "ttft": 1.531140208011493,
+          "tokens": 128,
+          "first_chunk": 1,
+          "seconds": 5.423990875016898,
+          "decode_tps": 32.62390748158223,
+          "peak_GB": 19.27613988,
+          "digest": "e00a147186f389db4dad640ed8b43c6408268df9f12d13a0e39f58011b43aad2"
+        }
+      ]
+    }
+  ],
+  "best_index": 1,
+  "decode_speedup": 1.6754898588493756
+}
